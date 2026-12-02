@@ -8,8 +8,7 @@ I build across disciplines—native Android apps, full-stack web products, 60fps
 
 - **Studio:** Founder of **AGX Studios**—software engineering, interactive web, and 3D motion design.
 - **Exploring:** Systems design, real-time graphics, microcontroller robotics, and calm developer tooling.
-- **Reach me:** `[your-email@example.com]` · [LinkedIn](https://linkedin.com/in/[your-handle]) · [X](https://x.com/[your-handle])
-
+- **Reach me:** `[contact.agx.studios@gmail.com]` ·
 ---
 
 ### Selected Work
