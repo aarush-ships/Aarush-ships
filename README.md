@@ -9,7 +9,6 @@
 <p align="center">
   <a href="mailto:contact.agx.studios@gmail.com"><img src="https://img.shields.io/badge/email-contact.agx.studios%40gmail.com-1D4ED8?style=flat-square" alt="Email"></a>
   <a href="https://github.com/aarush-ships?tab=repositories"><img src="https://img.shields.io/badge/open--source_projects-9-1D4ED8?style=flat-square" alt="9 open-source projects"></a>
-  <a href="https://github.com/aarush-ships?tab=followers"><img src="https://img.shields.io/github/followers/aarush-ships?color=1D4ED8&style=flat-square&label=followers" alt="Followers"></a>
 </p>
 
 I build software that stays out of your way: Android apps that work offline and ask for as few permissions as possible, developer tools that run on your own machine, and 3D, web and hardware projects on the side. Everything here is open source, documented, and built to run with no accounts and no tracking.
