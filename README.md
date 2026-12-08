@@ -5,7 +5,7 @@
 <br />
 
 <p align="center">
-  <a href="https://github.com/aarush-ships?tab=repositories"><img src="https://img.shields.io/badge/open--source_projects-10-1D4ED8?style=flat-square" alt="Open-source projects"></a>
+  <a href="https://github.com/aarush-ships?tab=repositories"><img src="https://img.shields.io/badge/open--source_projects-9-1D4ED8?style=flat-square" alt="Open-source projects"></a>
   <a href="https://github.com/aarush-ships?tab=followers"><img src="https://img.shields.io/github/followers/aarush-ships?color=1D4ED8&style=flat-square&label=followers" alt="Followers"></a>
   <a href="mailto:contact.agx.studios@gmail.com"><img src="https://img.shields.io/badge/email-contact.agx.studios%40gmail.com-1D4ED8?style=flat-square" alt="Email"></a>
 </p>
@@ -38,8 +38,7 @@ Everything below is public, documented, and built to run locally with no account
 | [**MonoFocus**](https://github.com/aarush-ships/monofocus) | <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square" alt="Kotlin"> | Calm, monochrome focus app. One task, one timer, zero distractions. |
 | [**MonoSpend**](https://github.com/aarush-ships/MonoSpend) | <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square" alt="Kotlin"> | Offline-first spend tracker, notification archive and RAM-only OTP vault. No internet or SMS permission. |
 | [**ShrinkJet**](https://github.com/aarush-ships/shrinkjet) | <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square" alt="Kotlin"> | 100% offline, hardware-accelerated FOSS video compressor and trimmer built on Media3. |
-| [**SplitSheet**](https://github.com/aarush-ships/Split-sheet) | <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square" alt="Kotlin"> | Offline-first expense splitting in a clean ledger table, settled up with UPI. |
-| [**SplitSheet (ledger edition)**](https://github.com/aarush-ships/SplitSheet) | <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square" alt="Kotlin"> | Spreadsheet-style group expense ledger with fewest-payment debt settlement. |
+| [**SplitSheet**](https://github.com/aarush-ships/SplitSheet) | <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square" alt="Kotlin"> | Offline, zero-permission expense splitting in a spreadsheet-style ledger, with fewest-payment settle-up over UPI. |
 #### Self-hosted
 
 | Project | Stack | What it does |
