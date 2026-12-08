@@ -1,72 +1,91 @@
-<div align="center">
-  <img src="./github-banner.svg" width="100%" alt="Aarush Gupta — Software, Hardware, 3D Motion & Applied Systems" />
-</div>
-
-<br />
+<a href="https://github.com/aarush-ships">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+    <img src="./assets/banner-dark.svg" width="100%" alt="Aarush Gupta: calm, offline-first software. Android apps, developer tools, and things that move.">
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://github.com/aarush-ships?tab=repositories"><img src="https://img.shields.io/badge/open--source_projects-9-1D4ED8?style=flat-square" alt="Open-source projects"></a>
-  <a href="https://github.com/aarush-ships?tab=followers"><img src="https://img.shields.io/github/followers/aarush-ships?color=1D4ED8&style=flat-square&label=followers" alt="Followers"></a>
   <a href="mailto:contact.agx.studios@gmail.com"><img src="https://img.shields.io/badge/email-contact.agx.studios%40gmail.com-1D4ED8?style=flat-square" alt="Email"></a>
+  <a href="https://github.com/aarush-ships?tab=repositories"><img src="https://img.shields.io/badge/open--source_projects-9-1D4ED8?style=flat-square" alt="9 open-source projects"></a>
+  <a href="https://github.com/aarush-ships?tab=followers"><img src="https://img.shields.io/github/followers/aarush-ships?color=1D4ED8&style=flat-square&label=followers" alt="Followers"></a>
 </p>
 
-I build across disciplines: native Android apps, full-stack web products, 60fps Three.js/WebGL motion systems, embedded robotics, and applied AI tools. I care about clean architecture, tactile interfaces, and shipping ideas from sketch to working hardware or code.
+I build software that stays out of your way: Android apps that work offline and ask for as few permissions as possible, developer tools that run on your own machine, and 3D, web and hardware projects on the side. Everything here is open source, documented, and built to run with no accounts and no tracking.
 
-- **Studio:** Founder of **AGX Studios**, covering software engineering, interactive web, and 3D motion design.
-- **Exploring:** Systems design, real-time graphics, microcontroller robotics, and calm developer tooling.
-- **Reach me:** [contact.agx.studios@gmail.com](mailto:contact.agx.studios@gmail.com)
+<br>
 
----
+## Developer tools
 
-### Open-Source Projects
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/aarush-ships/mcpfort"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/mcpfort-dark.svg"><img src="./assets/cards/mcpfort-light.svg" width="100%" alt="MCP Fort: local security proxy for MCP servers"></picture></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/aarush-ships/branchaudit"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/branchaudit-dark.svg"><img src="./assets/cards/branchaudit-light.svg" width="100%" alt="BranchAudit: review AI-written code before you push"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/aarush-ships/jlc-lint"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/jlc-lint-dark.svg"><img src="./assets/cards/jlc-lint-light.svg" width="100%" alt="jlc-lint: pre-flight cost linter for JLCPCB PCBA"></picture></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/aarush-ships/partigo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/partigo-dark.svg"><img src="./assets/cards/partigo-light.svg" width="100%" alt="PartiGo: self-hosted event RSVPs, waitlists and potlucks"></picture></a>
+    </td>
+  </tr>
+</table>
 
-Everything below is public, documented, and built to run locally with no accounts or tracking.
+## Android apps
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/aarush-ships/monoalarm"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/monoalarm-dark.svg"><img src="./assets/cards/monoalarm-light.svg" width="100%" alt="MonoAlarm: a monochrome alarm that actually wakes you up"></picture></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/aarush-ships/monofocus"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/monofocus-dark.svg"><img src="./assets/cards/monofocus-light.svg" width="100%" alt="MonoFocus: calm, monochrome focus timer"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/aarush-ships/MonoSpend"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/monospend-dark.svg"><img src="./assets/cards/monospend-light.svg" width="100%" alt="MonoSpend: offline spend tracker and OTP vault"></picture></a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/aarush-ships/shrinkjet"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/shrinkjet-dark.svg"><img src="./assets/cards/shrinkjet-light.svg" width="100%" alt="ShrinkJet: offline video compressor and trimmer"></picture></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/aarush-ships/SplitSheet"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/splitsheet-dark.svg"><img src="./assets/cards/splitsheet-light.svg" width="100%" alt="SplitSheet: split group expenses in a spreadsheet ledger"></picture></a>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
 
-#### Developer tools
+## Beyond GitHub
 
-| Project | Stack | What it does |
+| | Domain | What it is |
 | :--- | :--- | :--- |
-| [**MCP Fort**](https://github.com/aarush-ships/mcpfort) | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square" alt="Python"> | Local MCP security proxy and encrypted key vault. Pins tool manifests to block rug-pulls and moves plaintext API keys out of AI editor configs. |
-| [**BranchAudit**](https://github.com/aarush-ships/branchaudit) | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square" alt="Python"> | Pre-push self-review for AI-written code. Pairs your plan with your diff, flags risky changes and runs your checks. |
-| [**jlc-lint**](https://github.com/aarush-ships/jlc-lint) | <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square" alt="Python"> | KiCad-to-JLCPCB Economic PCBA pre-flight cost linter with in-stock Basic-part swap suggestions. |
-#### Android apps
+| **AGX 3D Engine** | WebGL · Three.js | 60fps interactive 3D brand reveal with a programmatic motion pipeline and video/keyframe export. |
+| **Project Helios** | Robotics · Embedded | Arduino/ESP32 rover platform built for hardware competitions and teleoperated testing. |
+| **Oriel** | Applied AI | A quiet AI workspace with multi-provider routing, offline LaTeX and PDF/SVG output. |
 
-| Project | Stack | What it does |
-| :--- | :--- | :--- |
-| [**MonoAlarm**](https://github.com/aarush-ships/monoalarm) | <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square" alt="Kotlin"> | Monochrome alarm clock built to actually wake you up, with Aggressive Wake tones, Loop-Back intervals and Talking Snooze. |
-| [**MonoFocus**](https://github.com/aarush-ships/monofocus) | <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square" alt="Kotlin"> | Calm, monochrome focus app. One task, one timer, zero distractions. |
-| [**MonoSpend**](https://github.com/aarush-ships/MonoSpend) | <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square" alt="Kotlin"> | Offline-first spend tracker, notification archive and RAM-only OTP vault. No internet or SMS permission. |
-| [**ShrinkJet**](https://github.com/aarush-ships/shrinkjet) | <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square" alt="Kotlin"> | 100% offline, hardware-accelerated FOSS video compressor and trimmer built on Media3. |
-| [**SplitSheet**](https://github.com/aarush-ships/SplitSheet) | <img src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square" alt="Kotlin"> | Offline, zero-permission expense splitting in a spreadsheet-style ledger, with fewest-payment settle-up over UPI. |
-#### Self-hosted
+## Toolkit
 
-| Project | Stack | What it does |
-| :--- | :--- | :--- |
-| [**PartiGo**](https://github.com/aarush-ships/partigo) | <img src="https://img.shields.io/badge/-Go-00ADD8?style=flat-square" alt="Go"> | Single-binary event RSVP, automatic waitlist and potluck hub in Go + SQLite. |
+<p>
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,py,go,ts,react,tailwind,threejs,cpp,arduino,blender,git&perline=12" alt="Kotlin, Android Studio, Python, Go, TypeScript, React, Tailwind CSS, Three.js, C++, Arduino, Blender, Git">
+</p>
 
-#### Beyond GitHub
+**Also:** Jetpack Compose, Room, Media3 · SQLite · Framer Motion · KiCad, ESP32 · After Effects, DaVinci Resolve, FFmpeg · MCP tooling and multi-provider LLM routing
 
-| Project | Domain | Focus |
-| :--- | :--- | :--- |
-| **AGX 3D Engine** | WebGL · Three.js | 60fps interactive 3D brand reveal and programmatic motion pipeline with video and keyframe export. |
-| **Project Helios** | Robotics · Embedded | Arduino/ESP32 rover platform engineered for hardware competitions and teleoperated testing. |
-| **Oriel** | Applied AI · Cross-Platform | Quiet workspace with multi-provider routing, offline LaTeX, and structured PDF/SVG pipelines. |
+## How I work
 
----
+- **Offline first.** If an app doesn't need the internet, it doesn't get the permission.
+- **Small and readable.** Few dependencies, plain code, tests where the math matters.
+- **Finished, not just started.** Every repo has setup steps, screenshots and a working build.
 
-### Toolkit
+## Let's build together
 
-- **Languages:** TypeScript, JavaScript, Python, Kotlin, Go, C/C++
-- **Web & Mobile:** React, Tailwind CSS, Framer Motion, Three.js / WebGL, Android (Kotlin / Jetpack Compose), Vercel
-- **3D & Motion:** Blender, After Effects, DaVinci Resolve, FFmpeg, programmatic video pipelines
-- **Hardware & Embedded:** Arduino, ESP32, ESP8266, KiCad, sensor & motor control
-- **AI & Automation:** Multi-provider LLM routing, SSE streaming, MCP tooling, structured document generation
-
----
-
-### Working Principles
-
-- **Range with depth:** Connect software, visual craft, and physical hardware instead of staying boxed into one layer.
-- **Craft in details:** Typography, frame pacing, latency, and error states matter as much as the core feature.
-- **Ship in the open:** Clean commits, reproducible setup steps, and real demos in every repository.
+Issues, ideas and pull requests are welcome on any project. Each repo has issue templates and a short contributing guide, and anything tagged [`good first issue`](https://github.com/search?q=user%3Aaarush-ships+label%3A%22good+first+issue%22+state%3Aopen&type=issues) is a good place to start. For anything bigger, email [contact.agx.studios@gmail.com](mailto:contact.agx.studios@gmail.com).

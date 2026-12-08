@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200" role="img" aria-label="MCP Fort: Local security proxy for MCP servers. Pins tool manifests, vaults your API keys.">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141417"/><stop offset="1" stop-color="#0A0A0C"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="559" height="199" rx="16" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+<rect x="28" y="28" width="76" height="76" rx="20" fill="#FFFFFF" fill-opacity="0.06"/>
+<svg x="34" y="34" width="64" height="64" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#FFFFFF"/>
+  <path d="M116 116 H184 V156 H224 V116 H256 V416 C172 384 116 320 116 236 Z" fill="#1D4ED8"/>
+  <path d="M396 116 H328 V156 H288 V116 H256 V416 C340 384 396 320 396 236 Z" fill="#111315"/>
+  <path d="M156 176 L256 144 L356 176 V238 C356 300 314 348 256 372 C198 348 156 300 156 238 Z" fill="none" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="miter"/>
+  <circle cx="256" cy="236" r="28" fill="#FFFFFF"/>
+  <path d="M242 254 L232 312 H280 L270 254 Z" fill="#FFFFFF"/>
+</svg>
+<text x="128" y="50" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4">DEVELOPER TOOL</text>
+<text x="128" y="82" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.6">MCP Fort</text>
+<path d="M512 44 L526 30 M514 30 H526 V42" fill="none" stroke="#71717A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="28" y="136" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15">Local security proxy for MCP servers.</text>
+<text x="28" y="157" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15">Pins tool manifests, vaults your API keys.</text>
+<circle cx="476.6" cy="162" r="5" fill="#3776AB"/>
+<text x="532" y="166" text-anchor="end" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Python</text>
+</svg>

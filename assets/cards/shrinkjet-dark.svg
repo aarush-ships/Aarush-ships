@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200" role="img" aria-label="ShrinkJet: Offline video compressor and trimmer. Hardware-accelerated, built on Media3.">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141417"/><stop offset="1" stop-color="#0A0A0C"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="559" height="199" rx="16" fill="url(#bg)" stroke="#FFFFFF" stroke-opacity="0.10"/>
+<rect x="28" y="28" width="76" height="76" rx="20" fill="#FFFFFF" fill-opacity="0.06"/>
+<svg x="34" y="34" width="64" height="64" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#000000"/>
+  <path d="M112 196 V112 H196 M316 112 H400 V196 M400 316 V400 H316 M196 400 H112 V316" fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M216 186 L330 256 L216 326 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="18" stroke-linejoin="round"/>
+</svg>
+<text x="128" y="50" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.4">ANDROID APP</text>
+<text x="128" y="82" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" letter-spacing="-0.6">ShrinkJet</text>
+<path d="M512 44 L526 30 M514 30 H526 V42" fill="none" stroke="#71717A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="28" y="136" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15">Offline video compressor and trimmer.</text>
+<text x="28" y="157" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15">Hardware-accelerated, built on Media3.</text>
+<circle cx="476.6" cy="162" r="5" fill="#7F52FF"/>
+<text x="532" y="166" text-anchor="end" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Kotlin</text>
+</svg>
